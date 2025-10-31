@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Spoon - Traditional Bangladeshi Recipes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">🥄</div>
+            <h1>Heritage Spoon</h1>
+        </div>
+        <p>Preserving the taste of Bangladesh</p>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h2>Traditional Bangladeshi Cuisine</h2>
+        <p>Discover the authentic flavors of Bangladesh with our collection of heritage recipes passed down through generations.</p>
+    </section>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <h2 class="section-title" id="recipes">Our Traditional Recipes</h2>
+        
+        <!-- Recipe Cards -->
+        <div class="recipes">
+            <!-- Recipe 1 -->
+            <div class="recipe-card">
+                <img src="images/biryani.jpg" alt="Kacchi Biryani" class="recipe-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="recipe-img-fallback" style="display: none;">
+                    <span>Kacchi Biryani</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Kacchi Biryani</h3>
+                    <p>Aromatic rice and marinated meat cooked together in a sealed pot, creating a flavorful masterpiece.</p>
+                    <button class="btn view-recipe" data-recipe="1">View Recipe</button>
+                </div>
+            </div>
+            
+            <!-- Recipe 2 -->
+            <div class="recipe-card">
+                <img src="images/shorshe-ilish.jpg" alt="Shorshe Ilish" class="recipe-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="recipe-img-fallback" style="display: none;">
+                    <span>Shorshe Ilish</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Shorshe Ilish</h3>
+                    <p>Hilsa fish marinated in a pungent mustard paste and steamed to perfection.</p>
+                    <button class="btn view-recipe" data-recipe="2">View Recipe</button>
+                </div>
+            </div>
+            
+            <!-- Recipe 3 -->
+            <div class="recipe-card">
+                <img src="images/morog-polao.jpg" alt="Morog Polao" class="recipe-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="recipe-img-fallback" style="display: none;">
+                    <span>Morog Polao</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Morog Polao</h3>
+                    <p>Fragrant rice cooked with spiced chicken, raisins, and nuts - a festive specialty.</p>
+                    <button class="btn view-recipe" data-recipe="3">View Recipe</button>
+                </div>
+            </div>
+            
+            <!-- Recipe 4 -->
+            <div class="recipe-card">
+                <img src="images/mughlai-paratha.jpg" alt="Mughlai Paratha" class="recipe-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="recipe-img-fallback" style="display: none;">
+                    <span>Mughlai Paratha</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Mughlai Paratha</h3>
+                    <p>Flaky, layered flatbread stuffed with spiced minced meat and eggs.</p>
+                    <button class="btn view-recipe" data-recipe="4">View Recipe</button>
+                </div>
+            </div>
+            
+            <!-- Recipe 5 -->
+            <div class="recipe-card">
+                <img src="images/beef-tehari.jpg" alt="Beef Tehari" class="recipe-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="recipe-img-fallback" style="display: none;">
+                    <span>Beef Tehari</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Beef Tehari</h3>
+                    <p>Spiced rice dish cooked with tender beef, a popular choice for special occasions.</p>
+                    <button class="btn view-recipe" data-recipe="5">View Recipe</button>
+                </div>
+            </div>
+            
+            <!-- Recipe 6 -->
+            <div class="recipe-card">
+                <img src="images/mishti-doi.jpg" alt="Mishti Doi" class="recipe-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="recipe-img-fallback" style="display: none;">
+                    <span>Mishti Doi</span>
+                </div>
+                <div class="recipe-content">
+                    <h3>Mishti Doi</h3>
+                    <p>Sweetened yogurt set in earthen pots, a traditional Bengali dessert.</p>
+                    <button class="btn view-recipe" data-recipe="6">View Recipe</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Recipe Details Section -->
+        <div id="recipe-details-container">
+            <!-- Recipe details will be displayed here by JavaScript -->
+        </div>
+        
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <h2 class="section-title">About Heritage Spoon</h2>
+            <div class="about-content">
+                <p>Heritage Spoon is dedicated to preserving and sharing the traditional recipes of Bangladesh that have been passed down through generations. Our mission is to keep these culinary treasures alive and accessible to everyone.</p>
+                <p>Each recipe on our site has been carefully documented from family kitchens across Bangladesh, ensuring authenticity and cultural significance.</p>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <p>Have a traditional recipe you'd like to share? We'd love to hear from you!</p>
+                <p>Email: info@heritagespoon.com</p>
+                <p>Follow us on social media for daily recipe inspiration</p>
+            </div>
+        </section>
+    </div>
+    
+    <!-- Hoober Button -->
+    <div class="hoober-btn" id="hooberBtn">
+        <span>↑</span>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Heritage Spoon - Traditional Bangladeshi Recipes. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
